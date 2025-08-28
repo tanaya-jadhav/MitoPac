@@ -1,0 +1,8 @@
+Sample: "SampleID"
+Input_bam: "Path to bam file"
+Hg38Reference_fasta: "Path to Hg38 reference fasta"
+chrMReference_fasta: "Path to chrM reference fasta"
+memory: "30G"
+cpu: 10
+alignment_threads: 10
+indel_error_rate: 0.1
